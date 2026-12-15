@@ -9,7 +9,7 @@ disable-model-invocation: true
 
 This block is a yravg adaptation. It is not part of Matt Pocock's upstream skill. The text after the end marker is verbatim upstream text from mattpocock/skills. MIT, Copyright (c) 2026 Matt Pocock. This copy is not an endorsement by Matt Pocock.
 
-Pinned commit: `abeeaf95660ba9e8b7c753eb38f441ca707a8823`.
+Pinned commit: `665a2d04a818b88e57e5f535f958794134857c25`.
 
 When the user asks you to change a specific file or write a specific document, do that change. Repo instructions and an owner decision outrank this skill. Ask the single highest-impact unresolved question, then wait. A recommended answer is not consent. Do not start a refactor, a scheduled architecture pass, or a product change the user did not ask for. Test observable behavior. A screenshot supports a visual claim only.
 
@@ -18,6 +18,8 @@ These actions stay off until the user asks for that action in this conversation:
 <!-- yravg-adapter:end -->
 
 Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS (`$TMPDIR`, else `/tmp`; `%TEMP%` on Windows) - not the current workspace.
+
+Start the document with the date and time you wrote it, and tell the next agent that every claim was true then but may have moved on: check any state (branches, PRs, issues) before acting on it.
 
 Include a "suggested skills" section in the document, naming which skills the next agent should call the Skill tool for.
 

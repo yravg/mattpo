@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-15)
+
+- Upstream sync to mattpocock/skills `665a2d04a818b88e57e5f535f958794134857c25`. files: +0 added, ~23 changed, -1 removed (applied)
+
 ## 0.1.0 (2026-11-23)
 
 - First public release as its own repo, `yravg/mattpo`, under MIT. The snapshot is mattpocock/skills `abeeaf95660ba9e8b7c753eb38f441ca707a8823` (upstream plugin 1.3.2): 27 published skills, 26 exposed, 1 vendor-only (`ask-matt`), 12 unpublished and not copied.
