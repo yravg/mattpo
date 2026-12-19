@@ -2,8 +2,8 @@
   "upstream": {
     "repo": "mattpocock/skills",
     "ref": "main",
-    "sha": "61703f8f71d668e40369940cc95e0d758d02e67b",
-    "synced_at": "2026-12-18T06:45:38.413Z",
+    "sha": "349eb107553f051004ac8fb48323ba4e0e804193",
+    "synced_at": "2026-12-19T06:29:15.736Z",
     "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
     "plugin_version": "1.3.2",
     "files": {
@@ -68,7 +68,7 @@
       "skills/engineering/wayfinder/agents/openai.yaml": "88bc81a11a6d52ac67aeaa76b8b619e387020d47c5133a4dd4927fd15c4ad073",
       "skills/engineering/wizard/SKILL.md": "bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1",
       "skills/engineering/wizard/agents/openai.yaml": "98f44d682d58e262f160dc59a8befc365e0aa65820dd0261864af26aa8e59d83",
-      "skills/engineering/wizard/template.sh": "d7f7010abe1d2b55b014025aab9fec00a02a09d305dfdd61adce89ceb174fea1",
+      "skills/engineering/wizard/template.sh": "50acbae873cab02ded55e61be817275b83fad4e7f562b2aea49719fe2920dd64",
       "skills/productivity/grill-me/SKILL.md": "caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637",
       "skills/productivity/grill-me/agents/openai.yaml": "c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b",
       "skills/productivity/grilling/SKILL.md": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
