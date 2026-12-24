@@ -7,7 +7,7 @@ description: Build and sharpen a project's domain model. Use when discussing cod
 
 This block is a yravg adaptation. It is not part of Matt Pocock's upstream skill. The text after the end marker is verbatim upstream text from mattpocock/skills. MIT, Copyright (c) 2026 Matt Pocock. This copy is not an endorsement by Matt Pocock.
 
-Pinned commit: `6634aff3416b6cd9cc6ac825ab68349096ff35eb`.
+Pinned commit: `688f28b1fffc493a91d0d92f4a41ec1a8a853194`.
 
 When the user asks you to change a specific file or write a specific document, do that change. Repo instructions and an owner decision outrank this skill. Ask the single highest-impact unresolved question, then wait. A recommended answer is not consent. Do not start a refactor, a scheduled architecture pass, or a product change the user did not ask for. Test observable behavior. A screenshot supports a visual claim only.
 
@@ -62,6 +62,10 @@ When the user uses a term that conflicts with the existing language in `GLOSSARY
 ### Sharpen fuzzy language
 
 When the user uses vague or overloaded terms, propose a precise canonical term. "You're saying 'account': do you mean the Customer or the User? Those are different things."
+
+### Qualify generic nouns
+
+When a generic noun (action, event, status, type) would mean two things in one context, **qualify** it with the concept that owns it: **Message Action**, not **Action**. Across contexts, leave it bare: the context already **qualifies** it.
 
 ### Discuss concrete scenarios
 

@@ -7,7 +7,7 @@ description: Investigate a question against high-trust primary sources and captu
 
 This block is a yravg adaptation. It is not part of Matt Pocock's upstream skill. The text after the end marker is verbatim upstream text from mattpocock/skills. MIT, Copyright (c) 2026 Matt Pocock. This copy is not an endorsement by Matt Pocock.
 
-Pinned commit: `6634aff3416b6cd9cc6ac825ab68349096ff35eb`.
+Pinned commit: `688f28b1fffc493a91d0d92f4a41ec1a8a853194`.
 
 When the user asks you to change a specific file or write a specific document, do that change. Repo instructions and an owner decision outrank this skill. Ask the single highest-impact unresolved question, then wait. A recommended answer is not consent. Do not start a refactor, a scheduled architecture pass, or a product change the user did not ask for. Test observable behavior. A screenshot supports a visual claim only.
 

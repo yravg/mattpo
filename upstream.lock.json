@@ -2,8 +2,8 @@
   "upstream": {
     "repo": "mattpocock/skills",
     "ref": "main",
-    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
-    "synced_at": "2026-12-20T06:36:27.423Z",
+    "sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+    "synced_at": "2026-12-24T07:30:13.112Z",
     "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
     "plugin_version": "1.3.2",
     "files": {
@@ -23,7 +23,7 @@
       "skills/engineering/diagnosing-bugs/scripts/hitl-loop.template.sh": "35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503",
       "skills/engineering/domain-modeling/ADR-FORMAT.md": "76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4",
       "skills/engineering/domain-modeling/GLOSSARY-FORMAT.md": "479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6",
-      "skills/engineering/domain-modeling/SKILL.md": "d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092",
+      "skills/engineering/domain-modeling/SKILL.md": "52fa37ac49e192742ebb8b58fae5cc32d06f6a634b02ea6ea546afbd704778a3",
       "skills/engineering/domain-modeling/agents/openai.yaml": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b",
       "skills/engineering/grill-with-docs/SKILL.md": "7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe",
       "skills/engineering/grill-with-docs/agents/openai.yaml": "94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9",

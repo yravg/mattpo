@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7 (2026-12-24)
+
+- Upstream sync to mattpocock/skills `688f28b1fffc493a91d0d92f4a41ec1a8a853194`. files: +0 added, ~1 changed, -0 removed (applied)
+
 ## 0.1.6 (2026-12-20)
 
 - Upstream sync to mattpocock/skills `6634aff3416b6cd9cc6ac825ab68349096ff35eb`. files: +0 added, ~1 changed, -0 removed (applied)
